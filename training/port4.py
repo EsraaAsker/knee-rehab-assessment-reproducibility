@@ -1,9 +1,7 @@
-# WHAT IT DOES: port4: the same architecture and training protocol as port3, with the epoch-selection rule fixed before any held-out number was seen. Changes from port3.py, and nothing else: * every epoch's checkpoint is kept (e{ep}_f{F
-# FILE: training/port4.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# ENVIRONMENT: PORT4_PACK, PORT4_WORK, PORT_FOLD, PORT_NO_EMG, PORT_RAW, PORT_SEED, PORT_SPLITS, PORT_TW
-# INVOKE: python port4.py CONFIG MINUTES WHICH
+# WHAT IT DOES: Train the network: same architecture and protocol as port3, with the epoch-selection rule fixed before any held-out number was seen. Every epoch's checkpoint is kept; each epoch logs inner-validation L2 and L3 balanced accuracy; the selected checkpoint is the argmax of inner-validation L2 balanced accuracy, earliest epoch on ties.
+# READS: the packed memmaps under $PORT4_PACK; the fold splits under $PORT_SPLITS
+# WRITES: checkpoints e{ep}_f{fold}_{config}[_s{seed}].pt, the selected best4_f{fold}_{config}[_s{seed}].pt, and the training log, under $PORT4_WORK
+# INVOKE: PORT4_PACK=/path/to/pack PORT4_WORK=/path/to/work PORT_SPLITS=configurations/folds PORT_FOLD=0 PORT_SEED=1 python port4.py base 240 base
 #
 """port4: the same architecture and training protocol as port3, with the epoch-selection rule
 fixed before any held-out number was seen.

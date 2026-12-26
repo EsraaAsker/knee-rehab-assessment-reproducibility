@@ -1,9 +1,7 @@
-# WHAT IT DOES: Build the per-subject window caches from the raw KneE-PAD arrays. One npz per subject in $PORT_WORK holding both the plain windows and the leave-one-trial-out z-scored windows, so that every fold and every configuration 
-# FILE: preprocessing/prep.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# ENVIRONMENT: PORT_N_FOLDS, PORT_RAW, PORT_SPLITS, PORT_WORK
-# INVOKE: imported or run without arguments; see the module body
+# WHAT IT DOES: Build the per-subject window caches from the raw KneE-PAD arrays: four windows at 50 percent overlap, Fourier resample to 593 IMU and 5,037 EMG samples, plus the leave-one-trial-out z-scored copies, one npz per subject. Resumable; an existing file is skipped. This is her window construction, unchanged.
+# READS: raw per-subject arrays under $PORT_RAW (the unpacked KneE-PAD dataset directory); the split files under $PORT_SPLITS
+# WRITES: one npz per subject under $PORT_WORK
+# INVOKE: PORT_RAW=/path/to/dataset PORT_SPLITS=configurations/folds PORT_WORK=/path/to/port python prep.py
 #
 """Build the per-subject window caches from the raw KneE-PAD arrays.
 

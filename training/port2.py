@@ -1,9 +1,7 @@
-# WHAT IT DOES: Streaming port of her architecture for a 1 GB RAM box. Pack once: consolidate the per-subject npz caches into float32 memmaps on disk. Train: read windows from the memmap per batch, normalise with train-only channel stat
-# FILE: training/port2.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# ENVIRONMENT: PORT_FOLD, PORT_NO_EMG, PORT_RAW, PORT_SEED, PORT_SPLITS, PORT_WORK
-# INVOKE: python port2.py CONFIG MINUTES WHICH
+# WHAT IT DOES: Pack the per-subject caches into float32 memmaps on disk, then train from the memmap batch by batch with train-only channel statistics. Model, loss, schedule and selection are unchanged from her code.
+# READS: the per-subject npz caches under $PORT_WORK; the fold splits under $PORT_SPLITS
+# WRITES: the packed memmaps (imu, emg, labels, trial ids) and the checkpoint and log of the run under $PORT_WORK
+# INVOKE: PORT_WORK=/path/to/port PORT_SPLITS=configurations/folds PORT_FOLD=0 PORT_SEED=1 python port2.py pack --which base   then   python port2.py train
 #
 """Streaming port of her architecture for a 1 GB RAM box.
 

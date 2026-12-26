@@ -1,9 +1,7 @@
-# WHAT IT DOES: Evaluate a port4 run: identical scoring to eval_port.py, reading the port4 work directory and the best4 checkpoint chosen by the pre-registered inner-validation rule.
-# FILE: evaluation/eval_port4.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# ENVIRONMENT: PORT4_WORK, PORT_FOLD, PORT_SEED, PORT_SPLITS
-# INVOKE: python eval_port4.py CONFIG MINUTES
+# WHAT IT DOES: Score a port4 run: L2, L3, per-exercise L3, L1 and the identity probe, using the same scoring as eval_port.py and the checkpoint the pre-registered rule selected.
+# READS: the packed memmaps and the selected best4 checkpoint; the fold splits under $PORT_SPLITS
+# WRITES: the eval JSON for that fold and seed under $PORT4_WORK
+# INVOKE: PORT4_PACK=/path/to/pack PORT4_WORK=/path/to/work PORT_FOLD=0 PORT_SEED=1 python eval_port4.py base 240
 #
 """Evaluate a port4 run: identical scoring to eval_port.py, reading the port4 work directory
 and the best4 checkpoint chosen by the pre-registered inner-validation rule."""

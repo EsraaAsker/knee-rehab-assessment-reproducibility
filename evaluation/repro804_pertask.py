@@ -1,19 +1,22 @@
-# WHAT IT DOES: Variant: one ExtraTrees per task (separate L2 2-class, L3 2-class on wrong trials only, L1 3-class, flat 9-class), same folds and estimator. Tests whether this reproduces the note's 0.7174 / 0.8433 / 0.9997 / 0.6503.
-# FILE: evaluation/repro804_pertask.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
+# WHAT IT DOES: One ExtraTrees per task (L2 two-class, L3 two-class on wrong trials only, L1 three-class, flat nine-class) over the 804-descriptor trial table, on the five fixed folds, under both fold definitions (the CSV fold column and the split files). This is the pipeline that reproduces to four decimals across environments.
+# READS: --features (the trial-level descriptor CSV), --splits (the fold JSONs), --out (where results go)
+# WRITES: repro804_pertask_csvfold.json and repro804_pertask_splits.json in --out
+# INVOKE: python repro804_pertask.py --features Dataset_Information/derived_packs/features_trial.csv --splits configurations/folds --out .
 #
-#!/usr/bin/env python3
 """Variant: one ExtraTrees per task (separate L2 2-class, L3 2-class on wrong trials only,
 L1 3-class, flat 9-class), same folds and estimator. Tests whether this reproduces the
 note's 0.7174 / 0.8433 / 0.9997 / 0.6503."""
-import csv, json
+import argparse, csv, json
 import numpy as np
 from sklearn.ensemble import ExtraTreesClassifier
 from sklearn.metrics import balanced_accuracy_score, accuracy_score
 
-rows = list(csv.DictReader(open('/tmp/ft.csv')))
+ap = argparse.ArgumentParser(description='One ExtraTrees per task over the 804-descriptor trial table.')
+ap.add_argument('--features', default='/tmp/ft.csv', help='trial-level descriptor CSV (trial_id, subject, label, fold, 804 columns)')
+ap.add_argument('--splits', default='/downloads/exp/splits', help='directory holding subject_independent_fold0-4.json')
+ap.add_argument('--out', default='/downloads/exp', help='directory for the per-mode result JSONs')
+a = ap.parse_args()
+rows = list(csv.DictReader(open(a.features)))
 cols = [c for c in rows[0] if c not in ('trial_id', 'subject', 'label', 'fold')]
 X = np.array([[float(r[c]) for c in cols] for r in rows], np.float32)
 y = np.array([int(r['label']) for r in rows], np.int64)
@@ -34,7 +37,7 @@ for mode in ('csvfold', 'splits'):
         if mode == 'csvfold':
             te = foldcol == f; tr = ~te
         else:
-            sp = json.load(open('/downloads/exp/splits/subject_independent_fold%d.json' % f))
+            sp = json.load(open('%s/subject_independent_fold%d.json' % (a.splits, f)))
             ts = set(key(t) for t in sp['test']); iv = set(key(t) for t in sp['inner_val'])
             te = np.isin(sub, sorted(ts)); tr = ~np.isin(sub, sorted(ts | iv))
         yt = y[te]
@@ -63,4 +66,4 @@ for mode in ('csvfold', 'splits'):
     print(mode, 'MEAN', {k: (round(float(np.mean([out[f][k] for f in out])), 4),
                               round(float(np.std([out[f][k] for f in out], ddof=1)), 4))
                           for k in out[0]}, flush=True)
-    json.dump(out, open('/downloads/exp/repro804_pertask_%s.json' % mode, 'w'), indent=1)
+    json.dump(out, open('%s/repro804_pertask_%s.json' % (a.out, mode), 'w'), indent=1)

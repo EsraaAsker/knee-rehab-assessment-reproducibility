@@ -1,8 +1,7 @@
-# WHAT IT DOES: Repetition-level split-half test of the base-to-gain relation, KneE-PAD 48-channel arm. Same design as the earlier split-half tests in this programme: unit = participant (test participants of each subject-independent fol
-# FILE: evaluation/split_half_knee.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
+# WHAT IT DOES: Repetition-level split-half test of the base-to-gain relation for the 48-channel arm: unit is the test participant of each subject-independent fold, decision per trial is the mean of the four window distributions at p(wrong) >= 0.5, 400 random balanced half-splits, 2.5 and 97.5 percentiles, gain = accuracy(standardised) - accuracy(base) on the same half.
+# READS: the exported per-trial predictions (preds4_trial_base_s1_f*.csv and preds4_trial_loo_s1_f*.csv)
+# WRITES: SPLIT_HALF_48CH.json
+# INVOKE: python split_half_knee.py (paths are set at the top of the file)
 #
 """Repetition-level split-half test of the base-to-gain relation, KneE-PAD 48-channel arm.
 
