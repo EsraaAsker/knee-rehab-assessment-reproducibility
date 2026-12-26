@@ -1,3 +1,8 @@
+# WHAT IT DOES: Pack the per-subject caches into float32 memmaps on disk, then train from the memmap batch by batch with train-only channel statistics. Model, loss, schedule and selection unchanged from her code.
+# READS: the per-subject npz caches under $PORT_WORK; the fold splits under $PORT_SPLITS
+# WRITES: the packed memmaps (imu, emg, labels, trial ids) and the checkpoint and log of the run under $PORT_WORK
+# INVOKE: PORT_WORK=... PORT_SPLITS=configurations/folds PORT_FOLD=0 PORT_SEED=1 python port2.py pack --which base ; python port2.py train
+#
 """Streaming port of her architecture for a 1 GB RAM box.
 
 Pack once: consolidate the per-subject npz caches into float32 memmaps on disk.
