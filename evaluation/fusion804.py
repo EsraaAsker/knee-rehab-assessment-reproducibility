@@ -1,3 +1,9 @@
+# WHAT IT DOES: Trial-level fusion: the base arm's trial embedding concatenated with the 804 descriptor export, one ExtraTrees per fold. Also ExtraTrees on the embedding alone, for the record. Descriptor export: /tmp/ft.csv = features_t
+# FILE: evaluation/fusion804.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python fusion804.py
+#
 #!/usr/bin/env python3
 """Trial-level fusion: the base arm's trial embedding concatenated with the 804 descriptor
 export, one ExtraTrees per fold. Also ExtraTrees on the embedding alone, for the record.

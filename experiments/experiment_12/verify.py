@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_12/verify.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python verify.py
+#
 import numpy as np, json
 from sklearn.metrics import balanced_accuracy_score, accuracy_score
 from sklearn.decomposition import PCA

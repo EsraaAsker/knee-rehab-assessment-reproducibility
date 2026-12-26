@@ -1,3 +1,9 @@
+# WHAT IT DOES: The source model, mode A (IMU only), reconstructed verbatim. MS(c, d=32) is the multi-scale convolutional block: three parallel branches with kernel sizes 3 / 7 / 15, each Conv-BN-GELU-Conv-GELU at width d, concatenated 
+# FILE: models/reference_model_phytmo_port.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python reference_model_phytmo_port.py
+#
 """The source model, mode A (IMU only), reconstructed verbatim.
 
 MS(c, d=32) is the multi-scale convolutional block: three parallel branches with

@@ -1,3 +1,9 @@
+# WHAT IT DOES: Experiment 2 (offline half): width x aggregation interaction, all arms, same folds. Arms and what differs: modea width 128, IMU only (archived) w16imu width 16, IMU only (new run, this task) w16 width 16, IMU+EMG (archiv
+# FILE: experiments/experiment_14/exp2_offline.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python exp2_offline.py
+#
 """Experiment 2 (offline half): width x aggregation interaction, all arms, same folds.
 
 Arms and what differs:

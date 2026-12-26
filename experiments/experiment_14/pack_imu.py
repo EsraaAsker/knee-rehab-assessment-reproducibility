@@ -1,3 +1,9 @@
+# WHAT IT DOES: Consolidate the per-subject IMU caches into one float32 memmap (+ labels, + trial ids).
+# FILE: experiments/experiment_14/pack_imu.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python pack_imu.py
+#
 """Consolidate the per-subject IMU caches into one float32 memmap (+ labels, + trial ids)."""
 import pathlib
 import numpy as np

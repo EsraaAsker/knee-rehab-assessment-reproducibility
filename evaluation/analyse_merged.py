@@ -1,3 +1,9 @@
+# WHAT IT DOES: Per-exercise and per-subject breakdowns from the saved merged-set predictions.
+# FILE: evaluation/analyse_merged.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python analyse_merged.py
+#
 #!/usr/bin/env python3
 """Per-exercise and per-subject breakdowns from the saved merged-set predictions."""
 import glob, json, os, sys

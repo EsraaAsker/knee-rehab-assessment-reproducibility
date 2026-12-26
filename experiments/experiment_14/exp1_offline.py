@@ -1,3 +1,9 @@
+# WHAT IT DOES: Experiment 1 (offline arm): window aggregation as a decision-layer arm. Everything is computed from the archived per-window prediction files; no model is retrained. Rules are applied at the trial level: the trial decisio
+# FILE: experiments/experiment_14/exp1_offline.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python exp1_offline.py
+#
 """Experiment 1 (offline arm): window aggregation as a decision-layer arm.
 
 Everything is computed from the archived per-window prediction files; no model is retrained.

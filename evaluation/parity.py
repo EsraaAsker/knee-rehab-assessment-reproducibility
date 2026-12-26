@@ -1,3 +1,10 @@
+# WHAT IT DOES: Parity: her original in-memory path vs the streaming port, same reference batch.
+# FILE: evaluation/parity.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: PORT_FOLD, PORT_RAW, PORT_SPLITS, PORT_WORK
+# INVOKE: python parity.py
+#
 """Parity: her original in-memory path vs the streaming port, same reference batch."""
 import json, os, pathlib
 import numpy as np, torch

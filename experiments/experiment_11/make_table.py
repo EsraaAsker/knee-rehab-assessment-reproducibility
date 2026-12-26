@@ -1,3 +1,9 @@
+# WHAT IT DOES: Consolidated GAITEX table: neural arm and descriptor arm on the same derived channels.
+# FILE: experiments/experiment_11/make_table.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_table.py
+#
 #!/usr/bin/env python3
 """Consolidated GAITEX table: neural arm and descriptor arm on the same derived channels."""
 import csv, glob, json

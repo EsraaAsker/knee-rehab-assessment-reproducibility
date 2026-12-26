@@ -1,3 +1,9 @@
+# WHAT IT DOES: Aggregate the GAITEX neural folds: per-fold table, mean and SD, per-exercise split, probe.
+# FILE: experiments/experiment_11/summarise.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python summarise.py
+#
 #!/usr/bin/env python3
 """Aggregate the GAITEX neural folds: per-fold table, mean and SD, per-exercise split, probe."""
 import glob, json, os

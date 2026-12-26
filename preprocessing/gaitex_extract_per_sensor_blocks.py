@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: preprocessing/gaitex_extract_per_sensor_blocks.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python gaitex_extract_per_sensor_blocks.py
+#
 import csv,os,sys,math,json
 DATA='/tmp/gaitex/data'
 TS='/tmp/gaitex/raw1'

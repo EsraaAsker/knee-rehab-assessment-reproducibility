@@ -1,3 +1,8 @@
+# WHAT IT DOES: Score a port4 run: L2, L3, per-exercise L3, L1 and the identity probe, with the same scoring as eval_port.py and the checkpoint the pre-registered rule selected.
+# READS: the packed memmaps and the selected best4 checkpoint; the fold splits under $PORT_SPLITS
+# WRITES: the eval JSON for that fold and seed under $PORT4_WORK
+# INVOKE: PORT4_PACK=... PORT4_WORK=... PORT_FOLD=0 PORT_SEED=1 python eval_port4.py base 240
+#
 """Evaluate a port4 run: identical scoring to eval_port.py, reading the port4 work directory
 and the best4 checkpoint chosen by the pre-registered inner-validation rule."""
 import argparse, json, os, time, pathlib

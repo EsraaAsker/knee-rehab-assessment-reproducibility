@@ -1,3 +1,9 @@
+# WHAT IT DOES: PHYTMO -> per-repetition window cache. Segmentation ------------ PHYTMO ships series (~42 s), not repetitions. Repetition boundaries are taken from the optical reference: the knee angle between the thigh and shin rigid b
+# FILE: preprocessing/make_cache.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_cache.py
+#
 """PHYTMO -> per-repetition window cache.
 
 Segmentation

@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: training/driver.sh
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python driver.sh
+#
 #!/bin/bash
 # Idempotent driver for the KneE-PAD neural grid on this box.
 # Usage: driver.sh prep | one <fold> <config> | phase2 | phase3 | phase4

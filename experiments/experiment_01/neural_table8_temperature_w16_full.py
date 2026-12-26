@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_01/neural_table8_temperature_w16_full.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python neural_table8_temperature_w16_full.py
+#
 import csv, hashlib, json, os, pathlib
 import numpy as np
 from scipy.optimize import minimize_scalar

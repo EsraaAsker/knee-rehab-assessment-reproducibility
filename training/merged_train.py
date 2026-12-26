@@ -1,3 +1,9 @@
+# WHAT IT DOES: Her network on the merged 24-channel shared representation. Configuration changes from the paper's model, recorded because the paper has to say them: * sensor slots: 4 of 8 (both thighs, both shins). The two posterior Kn
+# FILE: training/merged_train.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python merged_train.py
+#
 #!/usr/bin/env python3
 """Her network on the merged 24-channel shared representation.
 

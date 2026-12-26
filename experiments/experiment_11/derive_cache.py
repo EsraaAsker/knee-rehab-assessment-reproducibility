@@ -1,3 +1,9 @@
+# WHAT IT DOES: GAITEX -> derived pseudo-inertial channels -> per-repetition window cache. WHY THIS FILE EXISTS GAITEX ships 9 Xsens IMUs of ORIENTATION ONLY (37 columns: time + 9 x 4 quaternion components). Her network consumes acceler
+# FILE: experiments/experiment_11/derive_cache.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python derive_cache.py
+#
 #!/usr/bin/env python3
 """GAITEX -> derived pseudo-inertial channels -> per-repetition window cache.
 

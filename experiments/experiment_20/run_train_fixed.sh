@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_20/run_train_fixed.sh
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python run_train_fixed.sh
+#
 #!/bin/bash
 # advance one training run on the audit-fixed port4 (RNG complete at every checkpoint)
 export PORT_NO_EMG=1 PORT4_WORK=/downloads/exp/port_fix PORT_SPLITS=/downloads/work/splits PORT4_PACK=/downloads/exp/port/pack

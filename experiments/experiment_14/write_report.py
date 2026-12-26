@@ -1,3 +1,9 @@
+# WHAT IT DOES: Emit the results markdown from the generated CSVs (numbers never typed by hand).
+# FILE: experiments/experiment_14/write_report.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python write_report.py
+#
 """Emit the results markdown from the generated CSVs (numbers never typed by hand)."""
 import csv, pathlib
 import numpy as np

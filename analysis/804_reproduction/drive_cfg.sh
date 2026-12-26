@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: analysis/804_reproduction/drive_cfg.sh
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python drive_cfg.sh
+#
 #!/bin/bash
 # Advance one extra configuration by one ~105 s slice per invocation.
 # Usage: CFG=tw TW=1 ./drive_cfg.sh      (time-warping, base arm, seed 1)

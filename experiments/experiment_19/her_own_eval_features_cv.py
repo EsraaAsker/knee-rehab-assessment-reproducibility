@@ -1,3 +1,9 @@
+# WHAT IT DOES: Fixed-hyperparameter ExtraTrees L2 baseline on the FIXED M1 feature cache, over the split files in cv/splits/. No tuning, no test-set selection: hyperparameters are pre-specified. Usage: python cv/eval_features_cv.py --c
+# FILE: experiments/experiment_19/her_own_eval_features_cv.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python her_own_eval_features_cv.py CACHE OUT SPLITS TREES
+#
 """Fixed-hyperparameter ExtraTrees L2 baseline on the FIXED M1 feature cache, over the split files in cv/splits/.
 No tuning, no test-set selection: hyperparameters are pre-specified. Usage:
   python cv/eval_features_cv.py --cache <features_m1.npz> [--splits cv/splits] [--out cv/features_cv_results.json]"""

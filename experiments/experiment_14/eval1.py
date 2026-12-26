@@ -1,3 +1,9 @@
+# WHAT IT DOES: Inference + metrics for the IMU-only arms. Same rules and same probe as eval_port.py.
+# FILE: experiments/experiment_14/eval1.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python eval1.py CONFIG FOLD MINUTES
+#
 """Inference + metrics for the IMU-only arms. Same rules and same probe as eval_port.py."""
 import argparse, json, pathlib
 import numpy as np, torch

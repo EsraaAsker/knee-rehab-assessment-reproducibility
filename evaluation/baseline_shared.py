@@ -1,3 +1,9 @@
+# WHAT IT DOES: Descriptor baseline on the merged shared representation, subject-disjoint. Purpose: give the cross-dataset cells something comparable to sit against on the SAME 24-channel representation, without her network. Features ar
+# FILE: evaluation/baseline_shared.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python baseline_shared.py
+#
 #!/usr/bin/env python3
 """Descriptor baseline on the merged shared representation, subject-disjoint.
 

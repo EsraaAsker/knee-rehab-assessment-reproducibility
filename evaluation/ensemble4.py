@@ -1,3 +1,9 @@
+# WHAT IT DOES: Ensemble row: average per-window predicted probabilities across seeds within each fold, then apply her trial rule (mean of the four window distributions, argmax) and score. Single-seed columns come from the same CSVs, so
+# FILE: evaluation/ensemble4.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python ensemble4.py
+#
 """Ensemble row: average per-window predicted probabilities across seeds within each fold,
 then apply her trial rule (mean of the four window distributions, argmax) and score.
 Single-seed columns come from the same CSVs, so the comparison is like-for-like."""

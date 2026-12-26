@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_13/control.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python control.py
+#
 import numpy as np, pandas as pd, sys, json
 sys.path.insert(0,'/downloads/xaierr')
 from lib import *

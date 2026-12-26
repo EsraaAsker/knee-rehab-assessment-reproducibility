@@ -1,3 +1,10 @@
+# WHAT IT DOES: GAITEX -> shared derived representation -> per-repetition window cache. Same shared space as the KneE-PAD side: per sensor 6 channels = gravity direction (3, unit vector) + turn rate (3, deg/s). GAITEX measures neither, 
+# FILE: preprocessing/gaitex_shared_cache.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: GAITEX_EXERCISES
+# INVOKE: python gaitex_shared_cache.py
+#
 #!/usr/bin/env python3
 """GAITEX -> shared derived representation -> per-repetition window cache.
 

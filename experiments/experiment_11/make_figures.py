@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_11/make_figures.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_figures.py
+#
 #!/usr/bin/env python3
 import glob, json
 import numpy as np

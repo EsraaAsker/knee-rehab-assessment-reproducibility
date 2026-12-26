@@ -1,3 +1,9 @@
+# WHAT IT DOES: Reproduce the KneE-PAD 804-descriptor ExtraTrees result from her own trial-level export. Input: /tmp/ft.csv (concatenated features_trial.csv.gz parts, 2084 rows x 804 features + trial_id, subject, label, fold). Source: D
+# FILE: evaluation/repro804.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python repro804.py
+#
 #!/usr/bin/env python3
 """Reproduce the KneE-PAD 804-descriptor ExtraTrees result from her own trial-level export.
 

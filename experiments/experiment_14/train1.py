@@ -1,3 +1,9 @@
+# WHAT IT DOES: IMU-only runner for the XAI-to-accuracy experiments. Protocol identical to the archived port (port2.py): same windows, same network, same weighted cross-entropy with 0.05 label smoothing, AdamW 2e-4 / wd 1e-4, cosine ove
+# FILE: experiments/experiment_14/train1.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python train1.py CONFIG EPOCHS FOLD LAM
+#
 """IMU-only runner for the XAI-to-accuracy experiments.
 
 Protocol identical to the archived port (port2.py): same windows, same network, same

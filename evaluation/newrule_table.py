@@ -1,3 +1,9 @@
+# WHAT IT DOES: New-rule vs old-rule comparison, per fold and seed-averaged, for both arms. Reads: new rule /downloads/exp/port4work/eval4_f<F>_<arm>[_s<seed>].json old rule /downloads/exp/port/eval_f<F>_<arm>_s<seed>.json (seeds 2 and 
+# FILE: evaluation/newrule_table.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python newrule_table.py
+#
 """New-rule vs old-rule comparison, per fold and seed-averaged, for both arms.
 
 Reads:

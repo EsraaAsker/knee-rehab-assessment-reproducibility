@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_13/make_doc.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_doc.py
+#
 import json, numpy as np, pandas as pd
 D='/downloads/xaierr'
 S=json.load(open(f'{D}/results_stats.json')); C=json.load(open(f'{D}/results_perm.json'))

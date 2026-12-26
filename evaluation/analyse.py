@@ -1,3 +1,9 @@
+# WHAT IT DOES: Summarise the PHYTMO port grid: per-fold, per-exercise, and the gain relation.
+# FILE: evaluation/analyse.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python analyse.py
+#
 """Summarise the PHYTMO port grid: per-fold, per-exercise, and the gain relation."""
 import os, json, sys
 import numpy as np

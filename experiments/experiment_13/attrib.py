@@ -1,3 +1,9 @@
+# WHAT IT DOES: Build per-trial attribution table from archived per-window predictions. Same attribution as the 20 Dec level-3 XAI work: L3 margin per window dw_w = P(E2)_w - P(E1)_w ; trial margin D = mean_w dw_w additive contribution 
+# FILE: experiments/experiment_13/attrib.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python attrib.py
+#
 """Build per-trial attribution table from archived per-window predictions.
 Same attribution as the 20 Dec level-3 XAI work:
   L3 margin per window dw_w = P(E2)_w - P(E1)_w ; trial margin D = mean_w dw_w

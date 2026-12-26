@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: analysis/804_reproduction/drive4.sh
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python drive4.sh
+#
 #!/bin/bash
 # Advance the new-rule (port4) grid by one ~105 s slice per invocation.
 # Order: both arms seed by seed so a complete seed pair lands as early as possible.

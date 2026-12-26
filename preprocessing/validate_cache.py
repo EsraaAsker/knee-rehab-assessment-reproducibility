@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: preprocessing/validate_cache.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python validate_cache.py
+#
 import sys, os
 import numpy as np
 sys.path.insert(0, '/downloads/phytmo_port')

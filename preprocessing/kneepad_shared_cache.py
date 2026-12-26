@@ -1,3 +1,9 @@
+# WHAT IT DOES: KneE-PAD -> shared derived representation -> per-repetition window cache. Shared space (identical to the GAITEX side, see gaitex_shared_cache.py): per sensor, 6 channels = gravity direction (3, unit vector, g units) + tu
+# FILE: preprocessing/kneepad_shared_cache.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python kneepad_shared_cache.py
+#
 #!/usr/bin/env python3
 """KneE-PAD -> shared derived representation -> per-repetition window cache.
 

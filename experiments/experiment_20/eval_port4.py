@@ -1,3 +1,10 @@
+# WHAT IT DOES: Evaluate a port4 run: identical scoring to eval_port.py, reading the port4 work directory and the best4 checkpoint chosen by the pre-registered inner-validation rule.
+# FILE: experiments/experiment_20/eval_port4.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: PORT4_WORK, PORT_FOLD, PORT_SEED, PORT_SPLITS
+# INVOKE: python eval_port4.py CONFIG MINUTES
+#
 """Evaluate a port4 run: identical scoring to eval_port.py, reading the port4 work directory
 and the best4 checkpoint chosen by the pre-registered inner-validation rule."""
 import argparse, json, os, time, pathlib

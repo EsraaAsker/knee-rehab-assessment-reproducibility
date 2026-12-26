@@ -1,3 +1,9 @@
+# WHAT IT DOES: Draft figures for the knee rehab journal paper. Every value plotted here is copied from the tables of KneePaper v44 (Table 4, Table 5, Table 6, Table 7 of v66). Nothing is estimated or invented. These are drafts for revi
+# FILE: figures/make_figures.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_figures.py
+#
 """Draft figures for the knee rehab journal paper.
 
 Every value plotted here is copied from the tables of KneePaper v44

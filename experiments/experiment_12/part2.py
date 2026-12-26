@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_12/part2.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python part2.py
+#
 import numpy as np, json
 from sklearn.decomposition import PCA
 from sklearn.linear_model import LogisticRegression

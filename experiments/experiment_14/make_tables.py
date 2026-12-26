@@ -1,3 +1,9 @@
+# WHAT IT DOES: Build the write-up tables for the three XAI-driven accuracy experiments.
+# FILE: experiments/experiment_14/make_tables.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python make_tables.py
+#
 """Build the write-up tables for the three XAI-driven accuracy experiments."""
 import csv, json, pathlib
 import numpy as np

@@ -1,3 +1,9 @@
+# WHAT IT DOES: PHYTMO optical/inertial agreement library. Reads the raw PHYTMO archive (inertial/lower, optical raw/rigid_bodies/lower), reconstructs sensor orientation from accelerometer + gyroscope + magnetometer (Mahony complementar
+# FILE: experiments/experiment_09/phy_lib.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python phy_lib.py
+#
 """PHYTMO optical/inertial agreement library.
 
 Reads the raw PHYTMO archive (inertial/lower, optical raw/rigid_bodies/lower),

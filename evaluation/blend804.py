@@ -1,3 +1,10 @@
+# WHAT IT DOES: Probability-level blend: the base arm's trial-level head probabilities averaged 50/50 with the 804-descriptor ExtraTrees probabilities. No weight tuning, same folds, same test rows. Network probs: /downloads/exp/port4wor
+# FILE: evaluation/blend804.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: ARM
+# INVOKE: python blend804.py
+#
 #!/usr/bin/env python3
 """Probability-level blend: the base arm's trial-level head probabilities averaged 50/50 with the
 804-descriptor ExtraTrees probabilities. No weight tuning, same folds, same test rows.

@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: figures/fig_data.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python fig_data.py
+#
 import numpy as np, json
 # trial-level confusion matrices, counts, from the port's saved predictions
 CM = {

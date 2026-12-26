@@ -1,3 +1,10 @@
+# WHAT IT DOES: Evaluate the streaming port of her architecture: her rules and ours, same table.
+# FILE: evaluation/eval_port.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: PORT_FOLD, PORT_RAW, PORT_SPLITS, PORT_WORK
+# INVOKE: python eval_port.py CKPT CONFIG MINUTES
+#
 """Evaluate the streaming port of her architecture: her rules and ours, same table."""
 import argparse, json, os, time
 import numpy as np, torch

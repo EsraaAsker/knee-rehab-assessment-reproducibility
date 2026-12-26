@@ -1,3 +1,9 @@
+# WHAT IT DOES: PHYTMO optical-vs-inertial agreement: production pass (v5). Changes from v4: the optical-to-IMU clock offset is estimated from like-for-like events (optical knee-angle minima vs IMU-derived knee-angle minima), which remo
+# FILE: experiments/experiment_09/run_pass5.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python run_pass5.py
+#
 """PHYTMO optical-vs-inertial agreement: production pass (v5).
 
 Changes from v4: the optical-to-IMU clock offset is estimated from like-for-like

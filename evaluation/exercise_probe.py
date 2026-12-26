@@ -1,3 +1,9 @@
+# WHAT IT DOES: Exercise probe on the merged shared representation (the shortcut check). With one binary correct/wrong label over datasets whose exercise vocabularies do not overlap, a model can score by recognising WHICH EXERCISE it is
+# FILE: evaluation/exercise_probe.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python exercise_probe.py
+#
 #!/usr/bin/env python3
 """Exercise probe on the merged shared representation (the shortcut check).
 

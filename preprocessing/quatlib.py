@@ -1,3 +1,9 @@
+# WHAT IT DOES: Quaternion helpers (x, y, z, w convention). Verbatim from the recovered pipeline.
+# FILE: preprocessing/quatlib.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python quatlib.py
+#
 """Quaternion helpers (x, y, z, w convention).  Verbatim from the recovered pipeline."""
 import numpy as np
 

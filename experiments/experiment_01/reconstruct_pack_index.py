@@ -1,3 +1,9 @@
+# WHAT IT DOES: Rebuild pack/labels_base.npy and pack/tids_base.npy from the five committed split files. The run box held these two arrays in /home/ubuntu/port/pack; they are not in the Drive package. They are needed by neural_table8_te
+# FILE: experiments/experiment_01/reconstruct_pack_index.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python reconstruct_pack_index.py OUT SPLITS
+#
 """Rebuild pack/labels_base.npy and pack/tids_base.npy from the five committed split files.
 
 The run box held these two arrays in /home/ubuntu/port/pack; they are not in the Drive

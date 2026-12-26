@@ -1,3 +1,9 @@
+# WHAT IT DOES: Build per-subject IMU window caches from the raw KneE-PAD arrays (IMU branch only). Window construction is her code verbatim (4 windows, 50% overlap, Fourier resample to 593). The trial list is the union of the five subj
+# FILE: experiments/experiment_14/prep_imu.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python prep_imu.py
+#
 """Build per-subject IMU window caches from the raw KneE-PAD arrays (IMU branch only).
 
 Window construction is her code verbatim (4 windows, 50% overlap, Fourier resample to 593).

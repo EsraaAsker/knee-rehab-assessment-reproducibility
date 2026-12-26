@@ -1,3 +1,9 @@
+# WHAT IT DOES: Export per-window and per-trial predictions for one fold-run, keyed by participant/trial/fold. Reads infer_f<F>_<cfg>[_s<seed>].npz (written by eval_port.py infer) plus the pack's trial ids, and writes preds_window_<...>
+# FILE: evaluation/export_preds.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python export_preds.py
+#
 """Export per-window and per-trial predictions for one fold-run, keyed by participant/trial/fold.
 
 Reads infer_f<F>_<cfg>[_s<seed>].npz (written by eval_port.py infer) plus the pack's trial ids,

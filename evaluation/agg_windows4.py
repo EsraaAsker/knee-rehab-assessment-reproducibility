@@ -1,3 +1,9 @@
+# WHAT IT DOES: Item 1: confident-window aggregation instead of the four-window mean. Scored from saved per-window probabilities, no training. Three rules per trial: mean - the paper's rule: mean of the four window distributions, then a
+# FILE: evaluation/agg_windows4.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python agg_windows4.py
+#
 """Item 1: confident-window aggregation instead of the four-window mean.
 
 Scored from saved per-window probabilities, no training. Three rules per trial:

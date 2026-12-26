@@ -1,3 +1,9 @@
+# WHAT IT DOES: GAITEX neural arm: her architecture and decision layers on derived pseudo-inertial channels. Same arm structure as the KneE-PAD / PHYTMO port: * MS(c, d=32) multi-scale conv block (kernels 3/7/15), 2 TransformerEncoderLa
+# FILE: experiments/experiment_11/train_gaitex.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python train_gaitex.py BUDGET EPOCHS FOLDS
+#
 #!/usr/bin/env python3
 """GAITEX neural arm: her architecture and decision layers on derived pseudo-inertial channels.
 

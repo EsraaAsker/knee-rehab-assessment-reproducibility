@@ -1,3 +1,9 @@
+# WHAT IT DOES: Export per-window and per-trial predictions for one port4 fold-run. Same columns as /downloads/exp/export_preds.py, but reads the port4 work directory and writes into /downloads/exp/preds4 so nothing from the old-rule se
+# FILE: evaluation/export_preds4.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python export_preds4.py
+#
 """Export per-window and per-trial predictions for one port4 fold-run.
 
 Same columns as /downloads/exp/export_preds.py, but reads the port4 work directory and writes

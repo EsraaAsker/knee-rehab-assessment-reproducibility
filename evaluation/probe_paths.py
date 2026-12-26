@@ -1,3 +1,9 @@
+# WHAT IT DOES: Two code paths for the participant-identity probe on the Mode A archive run. Path A = the paper's definition (Section 3, the identity-probe paragraph, and eval_port.py metrics()): StandardScaler and PCA(50) fitted once o
+# FILE: evaluation/probe_paths.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python probe_paths.py
+#
 """Two code paths for the participant-identity probe on the Mode A archive run.
 
 Path A = the paper's definition (Section 3, the identity-probe paragraph, and eval_port.py

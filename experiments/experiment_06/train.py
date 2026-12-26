@@ -1,3 +1,9 @@
+# WHAT IT DOES: see the code below; no module docstring was written for this script.
+# FILE: experiments/experiment_06/train.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python train.py BATCH EPOCHS FOLDS LR MODELS OUT PATIENCE PROTOCOLS SEED
+#
 from __future__ import annotations
 import argparse,json,os,random,time
 from pathlib import Path

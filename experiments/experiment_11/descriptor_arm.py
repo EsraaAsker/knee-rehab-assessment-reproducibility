@@ -1,3 +1,9 @@
+# WHAT IT DOES: Descriptor arm on the SAME derived channels the neural arm consumes. Features per window (the cache's 54 channels = 9 IMUs x [gravity projection xyz, turn rate xyz]): per channel: mean, sd, min, max, range -> 5 x 54 = 27
+# FILE: experiments/experiment_11/descriptor_arm.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python descriptor_arm.py
+#
 #!/usr/bin/env python3
 """Descriptor arm on the SAME derived channels the neural arm consumes.
 

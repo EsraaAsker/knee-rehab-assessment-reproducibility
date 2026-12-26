@@ -1,3 +1,9 @@
+# WHAT IT DOES: Diagnostic only, inner validation only, not a configuration and not for the paper's tables. Question: why does concatenating the 804 with the 128-dim embedding fail to keep the descriptor arm's L3 advantage? Hypothesis: 
+# FILE: evaluation/diag_fusion.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python diag_fusion.py
+#
 #!/usr/bin/env python3
 """Diagnostic only, inner validation only, not a configuration and not for the paper's tables.
 

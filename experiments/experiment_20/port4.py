@@ -1,3 +1,10 @@
+# WHAT IT DOES: port4: the same architecture and training protocol as port3, with the epoch-selection rule fixed before any held-out number was seen. Changes from port3.py, and nothing else: * every epoch's checkpoint is kept (e{ep}_f{F
+# FILE: experiments/experiment_20/port4.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# ENVIRONMENT: PORT4_PACK, PORT4_WORK, PORT_EMG_ENV, PORT_FOLD, PORT_NO_EMG, PORT_RAW, PORT_SEED, PORT_SPLITS, PORT_TW
+# INVOKE: python port4.py CONFIG MINUTES WHICH
+#
 """port4: the same architecture and training protocol as port3, with the epoch-selection rule
 fixed before any held-out number was seen.
 

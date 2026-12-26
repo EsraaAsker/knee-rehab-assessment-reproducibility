@@ -1,3 +1,9 @@
+# WHAT IT DOES: Reduce the port's per-window predictions to the calibration and figure tables. Run on the machine that holds /home/ubuntu/port/infer_f<fold>_<arm>.npz, with the project venv: /home/ubuntu/portpkg/.venv-port/bin/python ex
+# FILE: evaluation/extract_from_infer_npz.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python extract_from_infer_npz.py
+#
 """Reduce the port's per-window predictions to the calibration and figure tables.
 
 Run on the machine that holds /home/ubuntu/port/infer_f<fold>_<arm>.npz, with the project venv:

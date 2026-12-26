@@ -1,3 +1,9 @@
+# WHAT IT DOES: Repetition-detection agreement with a refractory period matched to the repetition rate.
+# FILE: experiments/experiment_09/seg_only.py
+# READS: the inputs named below, plus anything passed as an argument or environment variable
+# WRITES: the outputs named below, or the paths given as arguments
+# INVOKE: python seg_only.py
+#
 """Repetition-detection agreement with a refractory period matched to the repetition rate."""
 import numpy as np, pandas as pd, sys
 sys.path.insert(0, '/tmp')
