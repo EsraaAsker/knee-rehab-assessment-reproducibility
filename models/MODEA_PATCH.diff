@@ -1,0 +1,52 @@
+--- /tmp/pristine/port2.py	2026-12-14 14:55:07.000000000 +0200
++++ port2.py	2026-12-14 14:56:55.672485540 +0200
+@@ -24,6 +24,7 @@
+ RAW = pathlib.Path(os.environ.get('PORT_RAW', '/downloads/raw/dataset'))
+ SPLITS = pathlib.Path(os.environ.get('PORT_SPLITS', '/downloads'))
+ FOLD = int(os.environ.get('PORT_FOLD', '0'))
++NO_EMG = os.environ.get('PORT_NO_EMG', '0') == '1'
+ SPLIT = SPLITS / f'subject_independent_fold{FOLD}.json'
+ PACK = WORK / 'pack'
+ 
+@@ -82,10 +83,13 @@
+ 
+ 
+ class Net(nn.Module):
+-    def __init__(self, width=128):
++    def __init__(self, width=128, use_emg=None):
+         super().__init__()
++        if use_emg is None:
++            use_emg = not NO_EMG
++        self.use = use_emg
+         self.u = MS(48); self.e = MS(8)
+-        self.proj = nn.Linear(128, 128)
++        self.proj = nn.Linear(128 if use_emg else 64, 128)
+         self.tr = nn.TransformerEncoder(nn.TransformerEncoderLayer(128, 4, 256, dropout=.1, batch_first=True, norm_first=True), 2)
+         self.att = nn.Linear(128, 1)
+         self.bott = nn.Linear(128, width) if width != 128 else nn.Identity()
+@@ -93,9 +97,13 @@
+ 
+     def forward(self, a, b, want_embed=False):
+         u = self.u(a).transpose(1, 2)
+-        e = torch.abs(b); e = self.e(e)
+-        e = nn.functional.adaptive_avg_pool1d(e, u.shape[1]).transpose(1, 2)
+-        z = self.tr(self.proj(torch.cat([u, e], -1)))
++        if self.use:
++            e = torch.abs(b); e = self.e(e)
++            e = nn.functional.adaptive_avg_pool1d(e, u.shape[1]).transpose(1, 2)
++            z = torch.cat([u, e], -1)
++        else:
++            z = u
++        z = self.tr(self.proj(z))
+         w = torch.softmax(self.att(z).squeeze(-1), -1)
+         z = (w[..., None] * z).sum(1)
+         zz = self.bott(z)
+@@ -156,7 +164,7 @@
+     print(f'config {args.config}: windows train {len(tr)} inner {len(va)} test {len(te)}', flush=True)
+     width = 16 if args.config == 'w16' else 64 if args.config == 'w64' else 128
+     torch.manual_seed(1); np.random.seed(1)
+-    net = Net(width)
++    net = Net(width, use_emg=(args.config != 'modea'))
+     opt = torch.optim.AdamW(net.parameters(), lr=2e-4, weight_decay=1e-4)
+     sch = torch.optim.lr_scheduler.CosineAnnealingLR(opt, 25)
+     ck = WORK / f'ck2_f{FOLD}_{args.config}.pt'

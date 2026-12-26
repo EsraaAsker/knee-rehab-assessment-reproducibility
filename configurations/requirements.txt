@@ -1,0 +1,6 @@
+# reference box versions (python 3.10.12, CPU only)
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+# CPU wheel: pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1
