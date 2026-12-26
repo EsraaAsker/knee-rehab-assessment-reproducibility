@@ -1,8 +1,3 @@
-# WHAT IT DOES: see the code below; no module docstring was written for this script.
-# FILE: analysis/804_reproduction/drive_cfg.sh
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
 #!/bin/bash
 # Advance one extra configuration by one ~105 s slice per invocation.
 # Usage: CFG=tw TW=1 ./drive_cfg.sh      (time-warping, base arm, seed 1)

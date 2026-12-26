@@ -1,9 +1,3 @@
-# WHAT IT DOES: Quaternion helpers (x, y, z, w convention). Verbatim from the recovered pipeline.
-# FILE: preprocessing/quatlib.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 """Quaternion helpers (x, y, z, w convention).  Verbatim from the recovered pipeline."""
 import numpy as np
 

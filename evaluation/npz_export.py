@@ -1,9 +1,3 @@
-# WHAT IT DOES: Regenerate the calibration and figure tables directly from the port's prediction files. python npz_export.py --work /path/to/port --splits /path/to/cv/splits --out ./tables `--work` is the directory holding infer_f<fold>
-# FILE: evaluation/npz_export.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: python npz_export.py OUT SPLITS WORK
-#
 """Regenerate the calibration and figure tables directly from the port's prediction files.
 
     python npz_export.py --work /path/to/port --splits /path/to/cv/splits --out ./tables

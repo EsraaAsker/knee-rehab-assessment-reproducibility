@@ -1,9 +1,3 @@
-# WHAT IT DOES: Fetch only the GAITEX segment-registered orientation CSVs needed for the merged set. GAITEX ships one 17.66 GB data.zip (Zenodo 10.5281/zenodo.15729056, CC BY 4.0). Every entry is STORED, so a single trial CSV can be rea
-# FILE: preprocessing/gaitex_fetch_trials.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 #!/usr/bin/env python3
 """Fetch only the GAITEX segment-registered orientation CSVs needed for the merged set.
 

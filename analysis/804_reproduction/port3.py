@@ -1,10 +1,3 @@
-# WHAT IT DOES: Streaming port of her architecture for a 1 GB RAM box. Pack once: consolidate the per-subject npz caches into float32 memmaps on disk. Train: read windows from the memmap per batch, normalise with train-only channel stat
-# FILE: analysis/804_reproduction/port3.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# ENVIRONMENT: PORT_FOLD, PORT_NO_EMG, PORT_RAW, PORT_SEED, PORT_SPLITS, PORT_WORK
-# INVOKE: python port3.py CONFIG MINUTES WHICH
-#
 """Streaming port of her architecture for a 1 GB RAM box.
 
 Pack once: consolidate the per-subject npz caches into float32 memmaps on disk.

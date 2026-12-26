@@ -1,9 +1,3 @@
-# WHAT IT DOES: Train the ported network on PHYTMO: base and per-participant standardised arms. Protocol (all inherited from the source recipe unless a README adaptation says otherwise): * five subject-disjoint folds, fold membership fr
-# FILE: training/train_grid.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 """Train the ported network on PHYTMO: base and per-participant standardised arms.
 
 Protocol (all inherited from the source recipe unless a README adaptation says

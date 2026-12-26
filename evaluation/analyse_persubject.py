@@ -1,9 +1,3 @@
-# WHAT IT DOES: Per-subject breakdowns from the saved merged-set predictions.
-# FILE: evaluation/analyse_persubject.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: /downloads/release/analysis_persubject.json
-# INVOKE: imported or run without arguments; see the module body
-#
 #!/usr/bin/env python3
 """Per-subject breakdowns from the saved merged-set predictions."""
 import glob, json, os

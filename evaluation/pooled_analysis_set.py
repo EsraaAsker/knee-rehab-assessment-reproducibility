@@ -1,9 +1,3 @@
-# WHAT IT DOES: Pooled L2 balanced accuracy per fold, with C01's squat windows excluded. Pooled = both exercises in one balanced-accuracy computation over the fold's held-out windows, after dropping C01's squat windows. Mean and sd are 
-# FILE: evaluation/pooled_analysis_set.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 """Pooled L2 balanced accuracy per fold, with C01's squat windows excluded.
 
 Pooled = both exercises in one balanced-accuracy computation over the fold's

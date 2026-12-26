@@ -1,8 +1,3 @@
-# WHAT IT DOES: Pack the per-subject caches into float32 memmaps on disk, then train from the memmap batch by batch with train-only channel statistics. Model, loss, schedule and selection are unchanged from her code.
-# READS: the per-subject npz caches under $PORT_WORK; the fold splits under $PORT_SPLITS
-# WRITES: the packed memmaps (imu, emg, labels, trial ids) and the checkpoint and log of the run under $PORT_WORK
-# INVOKE: PORT_WORK=/path/to/port PORT_SPLITS=configurations/folds PORT_FOLD=0 PORT_SEED=1 python port2.py pack --which base   then   python port2.py train
-#
 """Streaming port of her architecture for a 1 GB RAM box.
 
 Pack once: consolidate the per-subject npz caches into float32 memmaps on disk.
@@ -29,11 +24,6 @@ WORK = pathlib.Path(os.environ.get('PORT_WORK', '/downloads/exp/port'))
 RAW = pathlib.Path(os.environ.get('PORT_RAW', '/downloads/raw/dataset'))
 SPLITS = pathlib.Path(os.environ.get('PORT_SPLITS', '/downloads'))
 FOLD = int(os.environ.get('PORT_FOLD', '0'))
-SEED = int(os.environ.get('PORT_SEED', '1'))
-
-
-def ssuf():
-    return '' if SEED == 1 else f'_s{SEED}'
 NO_EMG = os.environ.get('PORT_NO_EMG', '0') == '1'
 SPLIT = SPLITS / f'subject_independent_fold{FOLD}.json'
 PACK = WORK / 'pack'
@@ -173,11 +163,11 @@ def train(args):
         channel_stats(which, m); stats = np.load(PACK / f'stats_f{FOLD}_{which}.npz')
     print(f'config {args.config}: windows train {len(tr)} inner {len(va)} test {len(te)}', flush=True)
     width = 16 if args.config == 'w16' else 64 if args.config == 'w64' else 128
-    torch.manual_seed(SEED); np.random.seed(SEED)
+    torch.manual_seed(1); np.random.seed(1)
     net = Net(width, use_emg=(args.config != 'modea'))
     opt = torch.optim.AdamW(net.parameters(), lr=2e-4, weight_decay=1e-4)
     sch = torch.optim.lr_scheduler.CosineAnnealingLR(opt, 25)
-    ck = WORK / f'ck2_f{FOLD}_{args.config}{ssuf()}.pt'
+    ck = WORK / f'ck2_f{FOLD}_{args.config}.pt'
     start = 0
     if ck.exists():
         st = torch.load(ck, map_location='cpu', weights_only=False)
@@ -191,7 +181,7 @@ def train(args):
         w.append(torch.tensor(cnt.sum() / (n * np.maximum(cnt, 1)), dtype=torch.float32))
     dl_tr = DataLoader(DS(which, win(tr), labels, stats, True), batch_size=32, shuffle=True)
     dl_va = DataLoader(DS(which, win(va), labels, stats), batch_size=64)
-    log = WORK / f'log2_f{FOLD}_{args.config}{ssuf()}.json'
+    log = WORK / f'log2_f{FOLD}_{args.config}.json'
     hist = json.load(open(log)) if log.exists() else []
     t_end = time.time() + args.minutes * 60
     for ep in range(start, 25):
@@ -221,7 +211,7 @@ def train(args):
         torch.save({'model': net.state_dict(), 'opt': opt.state_dict(), 'sch': sch.state_dict(), 'epoch': ep + 1, 'inner_f1': float(score)}, ck)
         prev = [h['inner_flat_macro_f1'] for h in hist[:-1]]
         if not prev or score >= max(prev):
-            torch.save({'model': net.state_dict(), 'epoch': ep + 1, 'inner_f1': float(score)}, WORK / f'best2_f{FOLD}_{args.config}{ssuf()}.pt')
+            torch.save({'model': net.state_dict(), 'epoch': ep + 1, 'inner_f1': float(score)}, WORK / f'best2_f{FOLD}_{args.config}.pt')
         print(f'epoch {ep + 1} inner_flat_macro_f1 {score:.4f} ({rec["seconds"]}s)', flush=True)
     print('train step finished', flush=True)
 

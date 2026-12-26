@@ -1,9 +1,3 @@
-# WHAT IT DOES: Shared descriptor + evaluation module for the cross-dataset comparison. One implementation of the per-window descriptors and of the leave-one-subject-out ExtraTrees protocol, so that every dataset in the comparison table
-# FILE: preprocessing/gaitex_descriptors.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: python gaitex_descriptors.py EXERCISE FEATURES IMU OUT PAIR PAIRS SUBJECT TASK TREES WINDOWS ZSCORE
-#
 #!/usr/bin/env python3
 """Shared descriptor + evaluation module for the cross-dataset comparison.
 

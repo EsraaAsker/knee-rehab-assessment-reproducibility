@@ -1,9 +1,3 @@
-# WHAT IT DOES: Optical (mocap) reader for PHYTMO raw CSV exports. Each file has a multi-line header: row 2 = marker/body types, row 3 = names, row 5 = channel kinds (Rotation / Position), row 6 = header labels; data starts at row 7. On
-# FILE: training/opt_io.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 """Optical (mocap) reader for PHYTMO raw CSV exports.
 
 Each file has a multi-line header: row 2 = marker/body types, row 3 = names,

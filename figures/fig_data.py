@@ -1,9 +1,3 @@
-# WHAT IT DOES: see the code below; no module docstring was written for this script.
-# FILE: figures/fig_data.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 import numpy as np, json
 # trial-level confusion matrices, counts, from the port's saved predictions
 CM = {

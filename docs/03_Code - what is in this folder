@@ -1,0 +1,27 @@
+﻿03_Code: what goes in this folder
+This folder is ready and waiting for the code. The files are held by the agents who ran the work and are being uploaded here; nothing has been placed in this folder yet, so nothing in it is claimed to be complete.
+What is coming, and what each file is for
+File
+	What it does
+	make_cv_splits.py
+	Builds the five grouped participant-disjoint folds and asserts their composition (lines 9 to 13 hold the split and its assertions).
+	prep.py
+	Preprocessing and the per-participant leave-one-trial-out normalisation used by the loo arm.
+	port2.py
+	The PHYTMO port: train-only statistics, the dataset class, the selection rule and the network with the five adaptations.
+	eval_port.py
+	Metrics and the identity probe for the ported model.
+	parity.py
+	The parity gate that checks the reimplementation against the reference implementation head by head.
+	param_audit.py
+	Reproduces the module-by-module parameter table in one command: 326,091 parameters in the forward pass, 364,683 instantiated, 38,592 in the EMG branch the forward path never calls.
+	kneepad_trials_804features_folds.csv.gz
+	The trial-level descriptor export: 2,084 trials, 813 columns of which 804 are descriptors, with the five-fold membership verified against the shipped split files.
+	The committed split files
+	The fold composition every participant-disjoint number is computed from.
+	METADATA.txt
+	The environment, the five split SHA-256 values and the per-fold checkpoint epochs.
+	The original project package
+	The reproducible package she sent on 6 December 2026, kept as the reference implementation the port is checked against.
+	If a file arrives that is not on this list, it is a newer artifact and the list is out of date rather than wrong. The runs that used these files are described in 04_Runs_and_Logs.
+State at 14 December 2026. This folder is populated. Read README.md first, then STATUS.md; README_CODE.md covers the four neural scripts. What is in it: the PHYTMO port package, also shipped as phytmo_port_artifact.zip with code and results only, where make_cache.py rebuilds the excluded 109 MB window cache in about three minutes from the raw archive; the GAITEX descriptor pipeline; and the neural scripts that turn saved run-box predictions into the calibration tables and figures. The list above describes what was expected, and the files in the folder are the record.

@@ -1,9 +1,3 @@
-# WHAT IT DOES: see the code below; no module docstring was written for this script.
-# FILE: evaluation/status_row.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 import json, sys, pathlib
 w = pathlib.Path('/downloads/exp/port'); f, c = sys.argv[1], sys.argv[2]
 d = json.load(open(w / f'eval_f{f}_{c}.json'))

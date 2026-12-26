@@ -1,9 +1,3 @@
-# WHAT IT DOES: Her network on the merged 24-channel shared representation. Configuration changes from the paper's model, recorded because the paper has to say them: * sensor slots: 4 of 8 (both thighs, both shins). The two posterior Kn
-# FILE: training/merged_train.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 #!/usr/bin/env python3
 """Her network on the merged 24-channel shared representation.
 

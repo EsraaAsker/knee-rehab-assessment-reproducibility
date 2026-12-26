@@ -1,9 +1,3 @@
-# WHAT IT DOES: Sensor-subset sensitivity sweep on PHYTMO. Not a placement study. No dataset here moves a sensor on the same participant, so a subset result says which positions carry the signal for that movement, and nothing about wher
-# FILE: training/sweep.py
-# READS: nothing by literal path (inputs are passed as arguments, read from environment variables, or imported)
-# WRITES: nothing by literal path (outputs are written to paths given as arguments)
-# INVOKE: imported or run without arguments; see the module body
-#
 """Sensor-subset sensitivity sweep on PHYTMO.
 
 Not a placement study. No dataset here moves a sensor on the same participant, so a
