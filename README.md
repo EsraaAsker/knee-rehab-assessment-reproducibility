@@ -1,7 +1,7 @@
 # Knee-rehabilitation movement-quality assessment: code and configurations
 
 Code, configurations and fold splits for the manuscript on wearable knee-rehabilitation assessment
-(three cohorts: KneE-PAD, PHYTMO, GAITEX, plus the 48-channel retrain). Private while the paper is under review.
+(three cohorts: KneE-PAD, PHYTMO, GAITEX, plus the 48-channel retrain). The code is public; the paper is under submission.
 
 **The outputs are not here.** Per-fold metrics, per-trial and per-window predictions, logs, checkpoints,
 figures, the datasets and their description, the manuscript and the NUMBER_MAP that goes from a printed
